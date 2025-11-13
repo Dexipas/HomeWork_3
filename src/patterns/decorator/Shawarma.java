@@ -1,0 +1,6 @@
+package patterns.decorator;
+
+public interface Shawarma {
+    public String getDescription();
+    public double getCost();
+}
